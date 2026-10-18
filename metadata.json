@@ -1,0 +1,6 @@
+{
+  "name": "ProteiNX - High-Performance Nutrition Bars & Gym Wholesale",
+  "description": "India's #1 high-performance protein bar with 21g clean whey isolate, 0g added sugar, and high-margin B2B gym partner program.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

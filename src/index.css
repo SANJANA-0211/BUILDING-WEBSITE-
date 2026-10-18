@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display-hero: "Outfit", sans-serif;
+  --font-headline-lg: "Outfit", sans-serif;
+  --font-headline-md: "Outfit", sans-serif;
+  --font-headline-sm: "Outfit", sans-serif;
+  --font-title-macro: "Outfit", sans-serif;
+  --font-label-caps: "Outfit", sans-serif;
+  --font-label-badge: "Outfit", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-body-sm: "Inter", sans-serif;
+
+  --color-primary: #a93800;
+  --color-primary-container: #ff5e15;
+  --color-primary-fixed: #ffdbcf;
+  --color-primary-fixed-dim: #ffb59b;
+  --color-on-primary: #ffffff;
+  --color-on-primary-fixed: #380d00;
+  --color-on-primary-fixed-variant: #812900;
+  --color-on-primary-container: #541800;
+
+  --color-surface: #fcf9f5;
+  --color-surface-bright: #fcf9f5;
+  --color-surface-dim: #dcdad6;
+  --color-surface-variant: #e5e2de;
+  --color-surface-container: #f0ede9;
+  --color-surface-container-low: #f6f3ef;
+  --color-surface-container-high: #eae8e4;
+  --color-surface-container-highest: #e5e2de;
+  --color-surface-container-lowest: #ffffff;
+
+  --color-on-surface: #1c1c1a;
+  --color-on-surface-variant: #5b4138;
+  --color-inverse-surface: #31302e;
+  --color-inverse-on-surface: #f3f0ec;
+
+  --color-secondary: #73584e;
+  --color-secondary-container: #fcd8ca;
+  --color-secondary-fixed: #ffdbcd;
+  --color-secondary-fixed-dim: #e2bfb2;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-fixed: #2a170f;
+  --color-on-secondary-fixed-variant: #5a4137;
+  --color-on-secondary-container: #785d52;
+
+  --color-tertiary: #7e5713;
+  --color-tertiary-container: #b98b44;
+  --color-tertiary-fixed: #ffddb1;
+  --color-tertiary-fixed-dim: #f2be71;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-fixed: #291800;
+  --color-on-tertiary-container: #3e2700;
+
+  --color-outline: #8f7066;
+  --color-outline-variant: #e4beb2;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #1c1c1a;
+    background-color: #fcf9f5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  vertical-align: middle;
+}
